@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026年12月11日 每日资讯汇总 | ADailyReport - 每日AI资讯</title>
+    <meta name="description" content="今日共收集 35 条资讯，涵盖 7 个来源。">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f7fa;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        header .date {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        /* Summary */
+        .summary {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .summary h2 {
+            color: #667eea;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .summary p {
+            color: #555;
+            font-size: 1.05rem;
+        }
+
+        /* Hot Topics */
+        .hot-topics {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .hot-topics h2 {
+            color: #ff6b6b;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .hot-topics ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+        }
+
+        .hot-topics li {
+            background: linear-gradient(135deg, #ff6b6b, #ffa500);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+        }
+
+        .hot-topics li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hot-topics li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Categories */
+        .category {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .category h2 {
+            color: #333;
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+
+        .category .description {
+            color: #888;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .article {
+            padding: 15px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .article:last-child {
+            border-bottom: none;
+        }
+
+        .article h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .article h3 a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .article h3 a:hover {
+            color: #667eea;
+        }
+
+        .article .meta {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 8px;
+        }
+
+        .article .meta span {
+            margin-right: 15px;
+        }
+
+        .article .summary-text {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Tools */
+        .tools {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .tools h2 {
+            color: #51cf66;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .tool-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .tool-item:last-child {
+            border-bottom: none;
+        }
+
+        .tool-item a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .tool-item a:hover {
+            text-decoration: underline;
+        }
+
+        .tool-item .desc {
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 4px;
+        }
+
+        /* Closing */
+        .closing {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+            text-align: center;
+            color: #666;
+        }
+
+        /* History */
+        .history {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .history h2 {
+            color: #333;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .history ul {
+            list-style: none;
+        }
+
+        .history li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .history li:last-child {
+            border-bottom: none;
+        }
+
+        .history a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .history a:hover {
+            text-decoration: underline;
+        }
+
+        .history .date {
+            color: #888;
+            font-size: 0.85rem;
+            margin-left: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .category, .summary, .hot-topics, .tools, .closing, .history {
+                padding: 20px;
+            }
+        }
+
+        /* Fallback badge */
+        .fallback-badge {
+            display: inline-block;
+            background: #ffe066;
+            color: #333;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🤖 ADailyReport - 每日AI资讯</h1>
+        <p class="date">📅 Invalid Date <span class="fallback-badge">简化版</span></p>
+    </header>
+
+    <div class="container">
+        <!-- 简报摘要 -->
+        <section class="summary">
+            <h2>📝 今日简报</h2>
+            <p>今日共收集 35 条资讯，涵盖 7 个来源。</p>
+        </section>
+
+        <!-- 热点话题 -->
+        
+
+        <!-- 分类资讯 -->
+        
+        <section class="category">
+            <h2>V2EX</h2>
+            <p class="description">来自 V2EX 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1264007#reply0" target="_blank" rel="noopener">[分享发现] Orca 最快的上手方式，就这 3 步</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">Orca 最快的上手方式，就这 3 步。
+1. 安装好 Orca，把所有按钮都去点一遍
+下载好后，先点一圈，看看每个入口是干嘛的，不懂的步骤 2 解决。Orca 官网
+2. 下载源码，让 Claude Code 带你学
+把 Orca 的源码下载下来，让 Claude Code 帮你找 3 份讲得清楚的保姆级文档教程。结合源码和教程一起学，不懂的地方直接甩图给 Opus，让它顺着源码把底层逻辑讲明白。想不会都难。Orca 源码
+其他新工具也可以这么学。我觉得这招特别省时间。
+3. 用「红研」找实操视频，查缺补漏
+如果还想看看抖音、小红书上其他博主是怎么用 Orca 的，可以用「红研」插件找实操视</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1264006#reply2" target="_blank" rel="noopener">[程序员] 如何让 agent 能够“看”屏幕</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">最近用 codex cli + ds ，实现 markdown 阅读器，完全按照 VSCode 的 Markdown Preview Enhance 功能和风格实现，用 GPUI 框架做。
+现在换成 claude code 再本加上 superpower 在修 bug ，要求每次截图验证，目前在朝好的方向发展。就是比较耗 token。
+想问下有没好的让 ai 理解屏幕显示内容的方案。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1264005#reply5" target="_blank" rel="noopener">[生活] 现在快递没法设定上门了么</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">坐标杭州，我记得去年用菜鸟好像能设定不放驿站，今年好像没有这个选项了，驿站的那个送货上门也变成了敬请期待没法点。打了各种物流反馈一下不要放驿站也没用，只能让几个快递送上来。之后小程序也设定了，名字和地址都备注要上门，但是还是没有上门。有点没招了，我记得之前不是说法律规定了要上门么？
+倒也理解快递费低赚不着，想说去驿站说说能不能每单加 3-5 块钱给我上门一下，但是故意错开时段取驿站好几次了，每次都找不着工作人员，全是大家取自己的快递。
+现在还有什么方法解决这个上门的问题吗？</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1264004#reply3" target="_blank" rel="noopener">[问与答] 想要一臺性價比高的遠程服務器，跑 win，主要替代當前的臺式機。</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">大部分時間在外面，自己用的是 air 丐版，在裝個 parallels desktop 資源基本就沒多少了。而且也是 arm 構架的。
+我一般用的是 guacamole，瀏覽器内解決，這樣我直接挂代理可以直連我服務器的 vm。速度 ok，但想用 win 做一些特有的活動，比如玩個游戲，開個黑。就無奈了。
+去過幾次網吧，解決下“生理”需求，但環境並不好，總歸沒有家裏乾净，也不習慣和精神小夥在一起的感覺。
+所以想直接買台遠程服務器吧，國内的，使用過順網云，延遲還是有的，勉强能開黑一把。但玩的的確不順手。
+咋整，我需要的機器要求不高，甚至集顯就夠了，獨立的話估計就 1080 或者 2060 就行了。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1264003#reply0" target="_blank" rel="noopener">[问与答] 准备入手 gemini pro 了，没用过反重力，自己的 google 号没有权限，需要创小号么，要注意什么？</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">暂无摘要</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>钛媒体</h2>
+            <p class="description">来自 钛媒体 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8237630.html" target="_blank" rel="noopener">池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">宝利国际的第二曲线就在眼前。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8237674.html" target="_blank" rel="noopener">告别规模安慰，出行市场进入盈利验证期</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">2026年出行行业并没有变坏，只是回到了更真实的经营环境。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8237589.html" target="_blank" rel="noopener">全季大观落地一周年；PANE获红杉中国与真格基金投资；坦博尔冲刺港股IPO；雅戈尔集团举办2027品牌发布会｜消研所周报</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">橘朵携手明星化妆师金鹤龙共创「灵巧」彩妆系列；欧莱雅“一代耀一代”科技女生赋能计划全年成果亮相科学之夜。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8237091.html" target="_blank" rel="noopener">年轻人的闲置经济学：一场2万亿的消费转向</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">聪明消费，算的是行情账、捡漏账、回血账、情绪账。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8237375.html" target="_blank" rel="noopener">山姆美团阿里，猛攻前置仓</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">前置仓为何成了商业巨头争抢的香饽饽？‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>雷峰网</h2>
+            <p class="description">来自 雷峰网 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html" target="_blank" rel="noopener">小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区</a></h3>
+                <p class="meta">
+                    <span>📰 雷峰网</span>
+                </p>
+                <p class="summary-text">12月10日，小米AI眼镜Pro全新发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务。
+小米与蚂蚁集团围绕虹膜核身场景展开深度合作。用户在主动开通并授权后，可使用支持虹膜核验的“看一下支付”功能。在商家发起支付后，用户通过眼镜查看商家收款码、浏览商户与付款信息，并进行按键确认，系统完成虹膜核验后即可完成付款。
+
+技术层面，蚂蚁集团提供泛终端虹膜AI核身解决方案，依托虹膜的唯一性、稳定性和防伪性，构建面向 AI 眼镜支付场景的安全核身能力。
+AI伴游也是时下文旅场景的流行功能。小米AI眼镜Pro联合蚂蚁灵影和支付宝共同打造了“城市伴游”功能，共同探索AI出行伴游新体验：用户佩戴以后，开启城市伴游</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html" target="_blank" rel="noopener">颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM</a></h3>
+                <p class="meta">
+                    <span>📰 雷峰网</span>
+                </p>
+                <p class="summary-text">RSI 的关键，在于找到模型与 Harness 最优配对
+
+
+
+
+
+    作者丨高允毅
+
+    编辑丨岑   峰
+                                                                                                       
+
+
+
+大家都在追求更强的模型，更强的 Harness，但当两者各自迭代升级却不匹配，这正是 Agent 进化史上的最大“内耗”。
+比如，模型习惯调用工具时，输出 XML 格式，但进化后的 Harness 却只接受 JSON 格式，那会导致任务失败；或者 Harness 新增</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html" target="_blank" rel="noopener">Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？</a></h3>
+                <p class="meta">
+                    <span>📰 雷峰网</span>
+                </p>
+                <p class="summary-text">中国开源模型强到让对手警惕了么？
+
+
+
+
+
+    作者丨高允毅
+
+    编辑丨岑   峰
+                                                                                                       
+
+
+
+开源 AI 圈 “自由下载”的时代，可能要在美国画上句号了。
+12月9日，美国国会提出一份议案《TRACE 法案》，以后在 Hugging Face、GitHub 这类平台下载“某些”开源 AI 模型，都要搞“实名制”了，如果违规，个人最高罚一万美元；平台把关不严，单次最高罚五万美元。
+在这</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html" target="_blank" rel="noopener">27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一</a></h3>
+                <p class="meta">
+                    <span>📰 雷峰网</span>
+                </p>
+                <p class="summary-text">当通用大模型的参数竞赛还在以"万亿"为单位刷新纪录时，一个只有27B参数的税务垂类模型，在CTA五科同题评测中拿到了综合第一。
+具体来看，百望股份TAX Mind以647.25分、92.46%的得分率，领先Qwen4-Max、MiniMax-M4、DeepSeek-v4.1与GLM-5.4四款通用大模型，再次把"参数规模≠专业能力"这一命题摆到了台面上。
+一场"以小博大"的同题评测
+本次评测采用CTA五科（税法一、税法二、涉税服务相关法律、财务与会计、涉税服务实务）模拟试卷同题测试，五科总分700分。
+结果显示，百望TAX Mind以647.25分位列第一，领先第二名Qwen4-Max（638</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html" target="_blank" rel="noopener">不动液冷系统，只换一块冷板，GPU就能再降10℃？</a></h3>
+                <p class="meta">
+                    <span>📰 雷峰网</span>
+                </p>
+                <p class="summary-text">一个装有72颗GPU的英伟达GB300 NVL72机柜，整柜功耗可达约140kW。
+这是什么概念？相当于在不到1平方米的空间里，70台2000W家用电磁炉同时开到最大功率。而AI机柜往往还需要24小时不间断运行。
+面对如此惊人的功率密度，液冷已经成为新一代高密度AI服务器的基础配置之一。
+但用上液冷，只是解决了第一道难题。随着GPU功耗持续攀升，芯片局部热点越来越难以控制，冷板越做越重，服务器内部的液冷管路也愈发复杂。
+能否用更轻的冷板，实现更高效的散热？
+这不仅关系到GPU的性能与运行可靠性，也关系到AI数据中心生产Token的成本。
+方寸之间，散热技术向效率要空间
+“现在GPU局部热点的热</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>少数派</h2>
+            <p class="description">来自 少数派 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/120420" target="_blank" rel="noopener">本周看什么 | 最近值得一看的 11 部作品</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...查看全文</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/84834" target="_blank" rel="noopener">Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/118462" target="_blank" rel="noopener">AI 时代，孩子还需要培养阅读能力吗？</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。查看全文</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/120372" target="_blank" rel="noopener">派早报：小米推出多款新品等</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">大上科技发布彩色墨水屏手机投屏器 Link2C 等。查看全文</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/117393" target="_blank" rel="noopener">一日一技｜借 ESP8266 实现 NAS 远程开机</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>爱范儿</h2>
+            <p class="description">来自 爱范儿 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">至少这一次，我们可以把繁琐的团建方案交给 AI，腾出时间，安心抬头看一场航展。
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">我们总要为后人留下一条能够溯流而上的路。
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">把六个座位换成六个气缸，宝马 M240i 才是「理想的家」</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">汽车市场也需要一台「理光 GR」。
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">诸神之战
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">技术之外，智己也在研究怎么做好一辆家用车
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>开源中国</h2>
+            <p class="description">来自 开源中国 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/news/504228" target="_blank" rel="noopener">qData 数据中台开源版 v1.6.11 发布：升级数据安全防护，强化数据质量管控</a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">qData 数据中台开源版 v1.6.11 发布。 本次版本围绕数据质量管理进行安全能力升级，重点完善数据查询安全控制与问题数据精准修复机制，进一步提升数据处理的安全性与可靠性。 产品入口：https://gitee.com/qiantongtech/qData 01 数据质量查询：升级安全防护机制 本次版本升级了数据质量查询安全机制，对规则引用的表、字...</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/news/504225" target="_blank" rel="noopener">mybatis之🔥 xbatis 1.10.16发版，最好用最简单最方便的ORM !</a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">推荐理由： 强、强、强 ，单表？连表？不想连表？让你直接少写 1/3 甚至 2/3 的持久层代码；API 简单 快捷 优雅 简洁 构建 SQL 非常强！用过的 没用过的都来体验，虽然有 AI 了，但是真正好用的 ORM 的还不能忽略的，除非你以后不维护。 1.10.15 - 2026-11-05 1：修复一些问题和优化代码 2：提前部分兼容 mybatis 3.6.0 ...</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/news/504222" target="_blank" rel="noopener">【AI 智能运维平台】本周更新：AI 编辑仪表盘支持组合图、筛选分组和数据变量</a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点，为运维管理员提供日常运维中的必备工具。 :loudspeaker: 【平台 · 本周更新速递】 :hammer_and_wrench: 系统管理 • 新增 Microsoft Teams 群聊小助手，可在告警通知模板和编排通知节点中选用，以全宽卡片发送消息...</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/news/504219" target="_blank" rel="noopener">模力方舟入选「2026 AI 引擎独角兽 TOP 50」：打通国产算力与开源模型服务</a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">2026 年 11 月 26 日，由杭州市良渚新城管理委员会指导，极新主办，触手 AI、致趣百川、北航杭研院概念验证中心、良渚芯云影视基地联合主办的「放量 · 2026 极新 AIGC 创新大会」在杭州良渚芯云影视基地举行。 大会期间，「2026 AI 引擎独角兽 TOP50」「2026 AIGC 行业创新榜 TOP100」「2026 AI 出海 TOP50」和「2026 ...</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/news/504218" target="_blank" rel="noopener">13 台量子计算机联网，21 秒破解一个比特币私钥</a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">上面这张图出自一篇针对加密货币进行量子攻击的研究论文，横轴是墙钟时间，纵轴是量子计算资源。三种策略，同一个目标：secp256k1 曲线上的离散对数——也就是比特币用的那套。 从左到右：单台机器 2.7M 秒；37 台经典联网 92 秒；13 台量子联网 21 秒。 论文《Quantum attacks on elliptic curve cryptography within t...</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>量子位</h2>
+            <p class="description">来自 量子位 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2026/12/516410.html" target="_blank" rel="noopener">21位AI一线大牛在北京分享的年度认知，已被300万人围观</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">激辩Agent时代</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2026/12/516403.html" target="_blank" rel="noopener">突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">奖金和新股票也暂停了</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2026/12/516393.html" target="_blank" rel="noopener">四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">触觉训练数据暴涨近10倍</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2026/12/516330.html" target="_blank" rel="noopener">17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2026/12/516326.html" target="_blank" rel="noopener">OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组</p>
+            </article>
+            
+        </section>
+        
+
+        <!-- 工具推荐 -->
+        
+
+        <!-- 结束语 -->
+        
+        <section class="closing">
+            <p>以上是今日资讯汇总，更多详情请点击链接查看。</p>
+        </section>
+        
+
+        <!-- 历史日报 -->
+        <section class="history">
+            <h2>📚 历史日报</h2>
+            <ul>
+                
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>🤖 由 <a href="https://github.com" target="_blank">ADailyReport</a> 自动生成</p>
+        <p>© 2026 ADailyReport - 每日AI资讯</p>
+    </footer>
+</body>
+</html>
