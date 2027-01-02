@@ -1,0 +1,267 @@
+{
+  "title": "2027年01月02日 每日资讯汇总",
+  "summary": "今日共收集 35 条资讯，涵盖 7 个来源。",
+  "hotTopics": [],
+  "categories": [
+    {
+      "name": "V2EX",
+      "description": "来自 V2EX 的最新资讯",
+      "items": [
+        {
+          "title": "[问与答] 子代理更耗 token 吗？",
+          "summary": "子代理这个概念是不是专门搞出来骗 token 的啊，本来 gpt 现在的额度就烧的很快，今天心血来潮让他把项目搞成子代理的，结果几下额度就烧干了，还没以前持久呢",
+          "url": "https://www.v2ex.com/t/1269394#reply0",
+          "source": "V2EX"
+        },
+        {
+          "title": "[生活] 2026 年年度总结",
+          "summary": "我从 2025 年总结文章里品尝到的是积极的甜，但 2026 年给我的感觉更像薄荷——苦涩但清新。少了一些乐观，多了一些谨慎和清醒。\n身体健康\n2026 年我运动了 175 次，全年日均 30 分钟，比去年有进步。一部分需要归功于 AI：帮我打造简单易用的运动记录工具、帮我在桌面的小屏幕上展示运动和睡眠记录；一部分需要归功于女朋友：给我介绍了在家也能做的原地慢跑。这些都让我更愿意运动了。\n日常体检依然正常，困扰我的还是那几样：视力下降、干眼症、睡眠质量、疲惫感等（都是 2025 年的老毛病😂）。AI 给我带来了正面影响（用语音和 AI 交互，少盯了一部分屏幕），也带来了负面影响（使用 AI ",
+          "url": "https://www.v2ex.com/t/1269393#reply0",
+          "source": "V2EX"
+        },
+        {
+          "title": "[分享创造] 做了一个电子书阅读器",
+          "summary": "项目重点关注的是仿真效果吧，不是一张纸做背景图片那种，用 Godot 做了纸张的纤维感和油墨的印刷感，截图和更多介绍在 https://github.com/liiyee/folio，感谢关注。",
+          "url": "https://www.v2ex.com/t/1269391#reply0",
+          "source": "V2EX"
+        },
+        {
+          "title": "[分享发现] Claude Opus 5.6 / Sonnet 5.6 避坑：budget_tokens 报 400 与 effort 控费",
+          "summary": "Anthropic 在 12 月 21 日放出 Claude Opus 5.6（claude-opus-5-6）和 Claude Sonnet 5.6（claude-sonnet-5-6）之后，100 万上下文 + 128K 输出、单价还维持在和 5.5 持平的 $4/$20 与 $2/$10，很多团队第一时间把 Claude Code 和内部 Agent 切了过去。结果实跑两天，高频踩中两个最典型的坑：老脚本直接报 400，以及明明单价没涨、单次重构耗的 Token 却比 5.5 更多。\n一、为什么原来好好的 budget_tokens 突然报 400？\n5.6 这一代最大的底层变化，是彻底",
+          "url": "https://www.v2ex.com/t/1269390#reply0",
+          "source": "V2EX"
+        },
+        {
+          "title": "[问与答] 独立开发 APP 接入大模型，现在有没有靠谱的免费方案？",
+          "summary": "如题，自己最近在开发一个个人 APP，核心场景是图片内容分析（需要调用多模态/视觉大模型）。\n产品的长期规划是让用户自己填 API Key 或者登录账号使用（BYOK 模式），这样后续我不需要承担用户的 Token 成本。但目前还在前期开发和测试验证阶段，想先找一些免费或者低成本白嫖的方案把流程跑通。\n想请教一下各位大佬，目前针对图片分析/视觉理解，有哪些靠谱的免费路子？比如：\n云厂商 / 平台的免费视觉 API：例如国内或海外哪些平台的 API 现在有长期免费的多模态模型，或者比较大方的免费额度？\n中转 / 聚合平台：有没有稳定且带免费视觉模型的聚合 API（兼容 OpenAI 格式最好）？",
+          "url": "https://www.v2ex.com/t/1269388#reply0",
+          "source": "V2EX"
+        }
+      ]
+    },
+    {
+      "name": "掘金",
+      "description": "来自 掘金 的最新资讯",
+      "items": [
+        {
+          "title": "Travis CI 6 月 30 日关停：还在跑 .travis.yml 的仓库，三条命令搬走",
+          "summary": "Travis CI 客户邮件确认 2027-06-30 在线平台下线，官网还没公告。我用 GitHub API 查了 20 个知名仓库，.travis.yml 一个不剩，附迁移命令。",
+          "url": "https://juejin.cn/post/7725678699177164800",
+          "source": "掘金"
+        },
+        {
+          "title": "JDK 25 编译报 ExceptionInInitializerError: com.sun.tools.javac.code.TypeTag :: UNKNOWN：Lombok 注解处理器的 2 种修法",
+          "summary": "JDK 25 下 Lombok 1.18.30 编译报 ExceptionInInitializerError，给出升级 1.18.48 加注解处理、或删 Lombok 改 record 两种修法。",
+          "url": "https://juejin.cn/post/7725649365385691179",
+          "source": "掘金"
+        },
+        {
+          "title": "911 条界面字，两份文件：没有页面的 App 怎么切语言",
+          "summary": "他的界面没有一页是真正的页面，全是浮在别人 App 上面的窗口，所以系统那个「应用内语言」对他无效。911 条字要一式两份，语言顺序是你选过的、包里编进去的、系统语言；办法是把语言塞进上下文，一个入口",
+          "url": "https://juejin.cn/post/7725643888170156082",
+          "source": "掘金"
+        },
+        {
+          "title": "实况窗 Live View Kit：外卖送到哪、航班到几号门",
+          "summary": "外卖送到哪、航班到几号门，不点开 App 也能看到。实况窗的权益申请、本地创建、Push 更新、生命周期与踩坑。",
+          "url": "https://juejin.cn/post/7725672893115629602",
+          "source": "掘金"
+        },
+        {
+          "title": "CRLF 藏了一个看不见的字符：清单里两个文件全打不开",
+          "summary": "同事从 Excel 导出一份清单 list.txt，里面就两行文件名，让我写个循环挨个读出来处理。跑完一看，两个文件全报 No such file or directory。文件明明就在同一个目录",
+          "url": "https://juejin.cn/post/7725400936487764003",
+          "source": "掘金"
+        }
+      ]
+    },
+    {
+      "name": "少数派",
+      "description": "来自 少数派 的最新资讯",
+      "items": [
+        {
+          "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+          "summary": "怎么让两块不同的屏幕在日常调节时，观感始终同步？查看全文",
+          "url": "https://sspai.com/post/121503",
+          "source": "少数派"
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "summary": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...查看全文",
+          "url": "https://sspai.com/post/122079",
+          "source": "少数派"
+        },
+        {
+          "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+          "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+          "url": "https://sspai.com/post/122084",
+          "source": "少数派"
+        },
+        {
+          "title": "告别 2026，用这些数据回顾这一年",
+          "summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
+          "url": "https://sspai.com/post/121840",
+          "source": "少数派"
+        },
+        {
+          "title": "城市漫游指南：在神户、在山与海之间散步",
+          "summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文",
+          "url": "https://sspai.com/post/121822",
+          "source": "少数派"
+        }
+      ]
+    },
+    {
+      "name": "钛媒体",
+      "description": "来自 钛媒体 的最新资讯",
+      "items": [
+        {
+          "title": "本田在印度越来越卖不动，却越来越离不开印度",
+          "summary": "本田在印度的市场份额已经接近历史低点，印度在本田全球制造与研发体系中的重要性，却有可能达到历史新高。",
+          "url": "https://www.tmtpost.com/8259805.html",
+          "source": "钛媒体"
+        },
+        {
+          "title": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
+          "summary": "2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。",
+          "url": "https://www.tmtpost.com/8260200.html",
+          "source": "钛媒体"
+        },
+        {
+          "title": "古巴的咖啡产业，为什么输给了蔗糖？",
+          "summary": "巴西和哥伦比亚，为什么留住了咖啡？",
+          "url": "https://www.tmtpost.com/8260224.html",
+          "source": "钛媒体"
+        },
+        {
+          "title": "造车六年，富士康交了多少学费？",
+          "summary": "照搬手机代工去北美接单，前几年为什么没走通？",
+          "url": "https://www.tmtpost.com/8260225.html",
+          "source": "钛媒体"
+        },
+        {
+          "title": "10亿元砸下在华工厂后，三养为什么还卖“临期酱”？",
+          "summary": "“火鸡面大王”，复刻不了自己。",
+          "url": "https://www.tmtpost.com/8260230.html",
+          "source": "钛媒体"
+        }
+      ]
+    },
+    {
+      "name": "量子位",
+      "description": "来自 量子位 的最新资讯",
+      "items": [
+        {
+          "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+          "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+          "url": "https://www.qbitai.com/2027/01/520632.html",
+          "source": "量子位"
+        },
+        {
+          "title": "把AI训疯的研究，顶会ICLR给全满分",
+          "summary": "岁月静好的数据也能训出“降临派”AI。",
+          "url": "https://www.qbitai.com/2027/01/520618.html",
+          "source": "量子位"
+        },
+        {
+          "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+          "summary": "16张卡单月抠出10万利润",
+          "url": "https://www.qbitai.com/2027/01/520603.html",
+          "source": "量子位"
+        },
+        {
+          "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+          "summary": "刚道歉又翻车了……",
+          "url": "https://www.qbitai.com/2027/01/520542.html",
+          "source": "量子位"
+        },
+        {
+          "title": "OpenAI也在偷偷回传用户隐私数据……",
+          "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+          "url": "https://www.qbitai.com/2027/01/520518.html",
+          "source": "量子位"
+        }
+      ]
+    },
+    {
+      "name": "爱范儿",
+      "description": "来自 爱范儿 的最新资讯",
+      "items": [
+        {
+          "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+          "summary": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问\r\n· 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地\r\n· 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        },
+        {
+          "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+          "summary": "依旧力大飞砖\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        },
+        {
+          "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+          "summary": "云备份，来得有点晚\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "url": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        },
+        {
+          "title": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+          "summary": "纯纯回旋镖\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "url": "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        },
+        {
+          "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+          "summary": "逃离数字，买回「麻烦」\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign",
+          "source": "爱范儿"
+        }
+      ]
+    },
+    {
+      "name": "开源中国",
+      "description": "来自 开源中国 的最新资讯",
+      "items": [
+        {
+          "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
+          "summary": "Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。项目方在官网列出三条定位：引擎独立、只做浏览器不做其他产品、不做默认搜索集成等形式的用户变现。 Ladybird 的首个 alpha 发布于 11 月 23 日，当时只有 macOS 和 Linux 两个平台。官方对这版 alpha ...",
+          "url": "https://www.oschina.net/news/504694/ladybird-windows-alpha",
+          "source": "开源中国"
+        },
+        {
+          "title": "有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪",
+          "summary": "每年 12 月，VLC 的橙色圆锥图标会戴上圣诞帽。软件工程师 Priyavrat Misra 近日发文记录他翻 VLC 源码找这个彩蛋的过程，也挖出了几个没被注意过的东西。 根据 Priyavrat Misra 的发现，VLC 圣诞帽的触发条件写在一个常量里：QT_XMAS_JOKE_DAY 定义为 354，取一年中的第 354 天，平年落在 12 月 20 日，闰年为 12 月 19...",
+          "url": "https://www.oschina.net/news/504693/vlc-santa-hat",
+          "source": "开源中国"
+        },
+        {
+          "title": "AI 为什么会编造不存在的 Python 接口？悉尼大学等实测8款模型",
+          "summary": "PyTorch 和 TensorFlow 都能转置张量，但指定维度的方式有所不同。如果用户要求沿用熟悉的调用方式，又限定必须换到另一个库，编程助手会指出条件冲突，还是写出一个看似合理却无法调用的接口？悉尼大学与澳大利亚联邦科学与工业研究组织 Data61 的研究者在 Impossible Requests 项目中，专门收集容易诱发这类错误的 Py...",
+          "url": "https://www.oschina.net/doc/888",
+          "source": "开源中国"
+        },
+        {
+          "title": "qData 数据中台开源版 v2.0.2 发布：增强 SQL 解析能力，优化脚本执行与 Oracle 元数据采集",
+          "summary": "qData 数据中台开源版 v2.0.2 正式发布。 本次更新重点完善自定义 SQL 解析与动态参数处理，优化离线、实时脚本执行策略，同时升级 Oracle 数据连接与元数据采集能力，并对平台基础功能进行细节完善。 产品入口： https://gitee.com/qiantongtech/qData 01 自定义 SQL 解析：支持动态参数与字段识别 本次更新完善了单表离...",
+          "url": "https://www.oschina.net/news/504690",
+          "source": "开源中国"
+        },
+        {
+          "title": "六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力 ",
+          "summary": "看一段柜门开合的视频，模型能否判断转轴的位置、门板能转过的角度，以及松手后门板会怎样运动？六角未来（HexaFuture）团队在 VisionCoder 中把这些问题转化为编程任务。模型先观察物体静止时的多角度画面，再查看可动部件受力和释放的过程，随后生成一份可在 MuJoCo 物理引擎中运行的仿真程序。研究者对重建物体与原始...",
+          "url": "https://www.oschina.net/doc/887",
+          "source": "开源中国"
+        }
+      ]
+    }
+  ],
+  "tools": [],
+  "closing": "以上是今日资讯汇总，更多详情请点击链接查看。",
+  "meta": {
+    "generatedAt": "2027-01-02T04:57:58.120Z",
+    "sourceCount": 35,
+    "date": "2027年01月02日",
+    "fallback": true
+  }
+}

@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2027年01月02日 每日资讯汇总 | ADailyReport - 每日AI资讯</title>
+    <meta name="description" content="今日共收集 35 条资讯，涵盖 7 个来源。">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f7fa;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        header .date {
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        /* Summary */
+        .summary {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .summary h2 {
+            color: #667eea;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .summary p {
+            color: #555;
+            font-size: 1.05rem;
+        }
+
+        /* Hot Topics */
+        .hot-topics {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .hot-topics h2 {
+            color: #ff6b6b;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .hot-topics ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+        }
+
+        .hot-topics li {
+            background: linear-gradient(135deg, #ff6b6b, #ffa500);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+        }
+
+        .hot-topics li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hot-topics li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Categories */
+        .category {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .category h2 {
+            color: #333;
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+
+        .category .description {
+            color: #888;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .article {
+            padding: 15px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .article:last-child {
+            border-bottom: none;
+        }
+
+        .article h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .article h3 a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .article h3 a:hover {
+            color: #667eea;
+        }
+
+        .article .meta {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 8px;
+        }
+
+        .article .meta span {
+            margin-right: 15px;
+        }
+
+        .article .summary-text {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* Tools */
+        .tools {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .tools h2 {
+            color: #51cf66;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .tool-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .tool-item:last-child {
+            border-bottom: none;
+        }
+
+        .tool-item a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .tool-item a:hover {
+            text-decoration: underline;
+        }
+
+        .tool-item .desc {
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 4px;
+        }
+
+        /* Closing */
+        .closing {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+            text-align: center;
+            color: #666;
+        }
+
+        /* History */
+        .history {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        .history h2 {
+            color: #333;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .history ul {
+            list-style: none;
+        }
+
+        .history li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .history li:last-child {
+            border-bottom: none;
+        }
+
+        .history a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .history a:hover {
+            text-decoration: underline;
+        }
+
+        .history .date {
+            color: #888;
+            font-size: 0.85rem;
+            margin-left: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .category, .summary, .hot-topics, .tools, .closing, .history {
+                padding: 20px;
+            }
+        }
+
+        /* Fallback badge */
+        .fallback-badge {
+            display: inline-block;
+            background: #ffe066;
+            color: #333;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🤖 ADailyReport - 每日AI资讯</h1>
+        <p class="date">📅 Invalid Date <span class="fallback-badge">简化版</span></p>
+    </header>
+
+    <div class="container">
+        <!-- 简报摘要 -->
+        <section class="summary">
+            <h2>📝 今日简报</h2>
+            <p>今日共收集 35 条资讯，涵盖 7 个来源。</p>
+        </section>
+
+        <!-- 热点话题 -->
+        
+
+        <!-- 分类资讯 -->
+        
+        <section class="category">
+            <h2>V2EX</h2>
+            <p class="description">来自 V2EX 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1269394#reply0" target="_blank" rel="noopener">[问与答] 子代理更耗 token 吗？</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">子代理这个概念是不是专门搞出来骗 token 的啊，本来 gpt 现在的额度就烧的很快，今天心血来潮让他把项目搞成子代理的，结果几下额度就烧干了，还没以前持久呢</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1269393#reply0" target="_blank" rel="noopener">[生活] 2026 年年度总结</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">我从 2025 年总结文章里品尝到的是积极的甜，但 2026 年给我的感觉更像薄荷——苦涩但清新。少了一些乐观，多了一些谨慎和清醒。
+身体健康
+2026 年我运动了 175 次，全年日均 30 分钟，比去年有进步。一部分需要归功于 AI：帮我打造简单易用的运动记录工具、帮我在桌面的小屏幕上展示运动和睡眠记录；一部分需要归功于女朋友：给我介绍了在家也能做的原地慢跑。这些都让我更愿意运动了。
+日常体检依然正常，困扰我的还是那几样：视力下降、干眼症、睡眠质量、疲惫感等（都是 2025 年的老毛病😂）。AI 给我带来了正面影响（用语音和 AI 交互，少盯了一部分屏幕），也带来了负面影响（使用 AI </p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1269391#reply0" target="_blank" rel="noopener">[分享创造] 做了一个电子书阅读器</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">项目重点关注的是仿真效果吧，不是一张纸做背景图片那种，用 Godot 做了纸张的纤维感和油墨的印刷感，截图和更多介绍在 https://github.com/liiyee/folio，感谢关注。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1269390#reply0" target="_blank" rel="noopener">[分享发现] Claude Opus 5.6 / Sonnet 5.6 避坑：budget_tokens 报 400 与 effort 控费</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">Anthropic 在 12 月 21 日放出 Claude Opus 5.6（claude-opus-5-6）和 Claude Sonnet 5.6（claude-sonnet-5-6）之后，100 万上下文 + 128K 输出、单价还维持在和 5.5 持平的 $4/$20 与 $2/$10，很多团队第一时间把 Claude Code 和内部 Agent 切了过去。结果实跑两天，高频踩中两个最典型的坑：老脚本直接报 400，以及明明单价没涨、单次重构耗的 Token 却比 5.5 更多。
+一、为什么原来好好的 budget_tokens 突然报 400？
+5.6 这一代最大的底层变化，是彻底</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.v2ex.com/t/1269388#reply0" target="_blank" rel="noopener">[问与答] 独立开发 APP 接入大模型，现在有没有靠谱的免费方案？</a></h3>
+                <p class="meta">
+                    <span>📰 V2EX</span>
+                </p>
+                <p class="summary-text">如题，自己最近在开发一个个人 APP，核心场景是图片内容分析（需要调用多模态/视觉大模型）。
+产品的长期规划是让用户自己填 API Key 或者登录账号使用（BYOK 模式），这样后续我不需要承担用户的 Token 成本。但目前还在前期开发和测试验证阶段，想先找一些免费或者低成本白嫖的方案把流程跑通。
+想请教一下各位大佬，目前针对图片分析/视觉理解，有哪些靠谱的免费路子？比如：
+云厂商 / 平台的免费视觉 API：例如国内或海外哪些平台的 API 现在有长期免费的多模态模型，或者比较大方的免费额度？
+中转 / 聚合平台：有没有稳定且带免费视觉模型的聚合 API（兼容 OpenAI 格式最好）？</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>掘金</h2>
+            <p class="description">来自 掘金 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://juejin.cn/post/7725678699177164800" target="_blank" rel="noopener">Travis CI 6 月 30 日关停：还在跑 .travis.yml 的仓库，三条命令搬走</a></h3>
+                <p class="meta">
+                    <span>📰 掘金</span>
+                </p>
+                <p class="summary-text">Travis CI 客户邮件确认 2027-06-30 在线平台下线，官网还没公告。我用 GitHub API 查了 20 个知名仓库，.travis.yml 一个不剩，附迁移命令。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://juejin.cn/post/7725649365385691179" target="_blank" rel="noopener">JDK 25 编译报 ExceptionInInitializerError: com.sun.tools.javac.code.TypeTag :: UNKNOWN：Lombok 注解处理器的 2 种修法</a></h3>
+                <p class="meta">
+                    <span>📰 掘金</span>
+                </p>
+                <p class="summary-text">JDK 25 下 Lombok 1.18.30 编译报 ExceptionInInitializerError，给出升级 1.18.48 加注解处理、或删 Lombok 改 record 两种修法。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://juejin.cn/post/7725643888170156082" target="_blank" rel="noopener">911 条界面字，两份文件：没有页面的 App 怎么切语言</a></h3>
+                <p class="meta">
+                    <span>📰 掘金</span>
+                </p>
+                <p class="summary-text">他的界面没有一页是真正的页面，全是浮在别人 App 上面的窗口，所以系统那个「应用内语言」对他无效。911 条字要一式两份，语言顺序是你选过的、包里编进去的、系统语言；办法是把语言塞进上下文，一个入口</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://juejin.cn/post/7725672893115629602" target="_blank" rel="noopener">实况窗 Live View Kit：外卖送到哪、航班到几号门</a></h3>
+                <p class="meta">
+                    <span>📰 掘金</span>
+                </p>
+                <p class="summary-text">外卖送到哪、航班到几号门，不点开 App 也能看到。实况窗的权益申请、本地创建、Push 更新、生命周期与踩坑。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://juejin.cn/post/7725400936487764003" target="_blank" rel="noopener">CRLF 藏了一个看不见的字符：清单里两个文件全打不开</a></h3>
+                <p class="meta">
+                    <span>📰 掘金</span>
+                </p>
+                <p class="summary-text">同事从 Excel 导出一份清单 list.txt，里面就两行文件名，让我写个循环挨个读出来处理。跑完一看，两个文件全报 No such file or directory。文件明明就在同一个目录</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>少数派</h2>
+            <p class="description">来自 少数派 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/121503" target="_blank" rel="noopener">App+1 | 光韵：让 Mac 的多屏亮度更好调节</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">怎么让两块不同的屏幕在日常调节时，观感始终同步？查看全文</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/122079" target="_blank" rel="noopener">本周看什么 | 最近值得一看的 9 部作品</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...查看全文</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/122084" target="_blank" rel="noopener">新玩意 258｜少数派的编辑们最近买了啥？</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/121840" target="_blank" rel="noopener">告别 2026，用这些数据回顾这一年</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">一起来看看你在这些数字载体上留下的痕迹吧。查看全文</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://sspai.com/post/121822" target="_blank" rel="noopener">城市漫游指南：在神户、在山与海之间散步</a></h3>
+                <p class="meta">
+                    <span>📰 少数派</span>
+                </p>
+                <p class="summary-text">从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>钛媒体</h2>
+            <p class="description">来自 钛媒体 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8259805.html" target="_blank" rel="noopener">本田在印度越来越卖不动，却越来越离不开印度</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">本田在印度的市场份额已经接近历史低点，印度在本田全球制造与研发体系中的重要性，却有可能达到历史新高。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8260200.html" target="_blank" rel="noopener">马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8260224.html" target="_blank" rel="noopener">古巴的咖啡产业，为什么输给了蔗糖？</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">巴西和哥伦比亚，为什么留住了咖啡？</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8260225.html" target="_blank" rel="noopener">造车六年，富士康交了多少学费？</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">照搬手机代工去北美接单，前几年为什么没走通？</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.tmtpost.com/8260230.html" target="_blank" rel="noopener">10亿元砸下在华工厂后，三养为什么还卖“临期酱”？</a></h3>
+                <p class="meta">
+                    <span>📰 钛媒体</span>
+                </p>
+                <p class="summary-text">“火鸡面大王”，复刻不了自己。</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>量子位</h2>
+            <p class="description">来自 量子位 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2027/01/520632.html" target="_blank" rel="noopener">爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2027/01/520618.html" target="_blank" rel="noopener">把AI训疯的研究，顶会ICLR给全满分</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">岁月静好的数据也能训出“降临派”AI。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2027/01/520603.html" target="_blank" rel="noopener">一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">16张卡单月抠出10万利润</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2027/01/520542.html" target="_blank" rel="noopener">越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">刚道歉又翻车了……</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.qbitai.com/2027/01/520518.html" target="_blank" rel="noopener">OpenAI也在偷偷回传用户隐私数据……</a></h3>
+                <p class="meta">
+                    <span>📰 量子位</span>
+                </p>
+                <p class="summary-text">敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>爱范儿</h2>
+            <p class="description">来自 爱范儿 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问
+· 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地
+· 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">依旧力大飞砖
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">云备份，来得有点晚
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">纯纯回旋镖
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign" target="_blank" rel="noopener">AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里</a></h3>
+                <p class="meta">
+                    <span>📰 爱范儿</span>
+                </p>
+                <p class="summary-text">逃离数字，买回「麻烦」
+#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>
+            </article>
+            
+        </section>
+        
+        <section class="category">
+            <h2>开源中国</h2>
+            <p class="description">来自 开源中国 的最新资讯</p>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/news/504694/ladybird-windows-alpha" target="_blank" rel="noopener">独立开源浏览器 Ladybird 发布 Windows 版本</a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。项目方在官网列出三条定位：引擎独立、只做浏览器不做其他产品、不做默认搜索集成等形式的用户变现。 Ladybird 的首个 alpha 发布于 11 月 23 日，当时只有 macOS 和 Linux 两个平台。官方对这版 alpha ...</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/news/504693/vlc-santa-hat" target="_blank" rel="noopener">有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪</a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">每年 12 月，VLC 的橙色圆锥图标会戴上圣诞帽。软件工程师 Priyavrat Misra 近日发文记录他翻 VLC 源码找这个彩蛋的过程，也挖出了几个没被注意过的东西。 根据 Priyavrat Misra 的发现，VLC 圣诞帽的触发条件写在一个常量里：QT_XMAS_JOKE_DAY 定义为 354，取一年中的第 354 天，平年落在 12 月 20 日，闰年为 12 月 19...</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/doc/888" target="_blank" rel="noopener">AI 为什么会编造不存在的 Python 接口？悉尼大学等实测8款模型</a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">PyTorch 和 TensorFlow 都能转置张量，但指定维度的方式有所不同。如果用户要求沿用熟悉的调用方式，又限定必须换到另一个库，编程助手会指出条件冲突，还是写出一个看似合理却无法调用的接口？悉尼大学与澳大利亚联邦科学与工业研究组织 Data61 的研究者在 Impossible Requests 项目中，专门收集容易诱发这类错误的 Py...</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/news/504690" target="_blank" rel="noopener">qData 数据中台开源版 v2.0.2 发布：增强 SQL 解析能力，优化脚本执行与 Oracle 元数据采集</a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">qData 数据中台开源版 v2.0.2 正式发布。 本次更新重点完善自定义 SQL 解析与动态参数处理，优化离线、实时脚本执行策略，同时升级 Oracle 数据连接与元数据采集能力，并对平台基础功能进行细节完善。 产品入口： https://gitee.com/qiantongtech/qData 01 自定义 SQL 解析：支持动态参数与字段识别 本次更新完善了单表离...</p>
+            </article>
+            
+            <article class="article">
+                <h3><a href="https://www.oschina.net/doc/887" target="_blank" rel="noopener">六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力 </a></h3>
+                <p class="meta">
+                    <span>📰 开源中国</span>
+                </p>
+                <p class="summary-text">看一段柜门开合的视频，模型能否判断转轴的位置、门板能转过的角度，以及松手后门板会怎样运动？六角未来（HexaFuture）团队在 VisionCoder 中把这些问题转化为编程任务。模型先观察物体静止时的多角度画面，再查看可动部件受力和释放的过程，随后生成一份可在 MuJoCo 物理引擎中运行的仿真程序。研究者对重建物体与原始...</p>
+            </article>
+            
+        </section>
+        
+
+        <!-- 工具推荐 -->
+        
+
+        <!-- 结束语 -->
+        
+        <section class="closing">
+            <p>以上是今日资讯汇总，更多详情请点击链接查看。</p>
+        </section>
+        
+
+        <!-- 历史日报 -->
+        <section class="history">
+            <h2>📚 历史日报</h2>
+            <ul>
+                
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>🤖 由 <a href="https://github.com" target="_blank">ADailyReport</a> 自动生成</p>
+        <p>© 2027 ADailyReport - 每日AI资讯</p>
+    </footer>
+</body>
+</html>
